@@ -1,7 +1,5 @@
-//来自于网络收集。如果有需要可以自行复制 
-
 {"urls": [
-//QQ群 导航
+
 {"url": "http://www.饭太硬.cc/tv ","name": "🌳常┃饭太硬1"},
 {"url": "http://www.饭太硬.net/tv ","name": "🌳常┃饭太硬2"},
 {"url": "http://www.饭太硬.art/tv  ","name": "🌳常┃饭太硬备0"},
@@ -28,8 +26,8 @@
 {"url": "http://www.英格里希嗷呜.top/tv ","name": "🌳常┃嗷呜备2"},
 {"url": "https://9877.kstore.space/sun.json ","name": "🌳常┃潇洒"},
 {"url": "https://space.四次元.com ","name": "🌳常┃潇洒备用"},
-//github 项目
-//https://gh-proxy.com/ 
+
+
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js.json ","name": "G┃高天流云"},
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json ","name": "G┃南风"},
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/refs/heads/main/XYQTVBox.json ","name": "G┃香雅情"},
@@ -40,7 +38,7 @@
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/lubin776/0/refs/heads/main/tvbox/b2.json ","name": "G┃奇奇少儿频道"},
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/xiaobaitulele/xptv/refs/heads/main/main/all_direct.json ","name": "G┃兔兔佬"},
 
-//https://gh.xxooo.cf/
+
 {"url": "https://gh.xxooo.cf/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js.json ","name": "G备1┃高天流云"},
 {"url": "https://gh.xxooo.cf/https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json ","name": "G备1┃南风"},
 {"url": "https://gh.xxooo.cf/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/refs/heads/main/XYQTVBox.json ","name": "G备1┃香雅情"},
@@ -55,7 +53,7 @@
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/jixiejishu/zyt/refs/heads/main/xszb.json ","name": "ZB"},
 {"url": "https://gh.xxooo.cf/https://raw.githubusercontent.com/jixiejishu/zyt/refs/heads/main/xszb.json ","name": "ZB备"},
 
-//md5源 影视 webhtv 默影视 可以批量导入，    uzn  蚂蚁影视 AinanPlayer tvs   神秘猫源的CatPawPlayer  单个线路导入
+
 
 {"url": "https://9280.kstore.vip/cat/index.js.md5 ","name": "🐈猫源┃放牛/唐三"},
 {"url": "http://wexfnw:wexfnw@cat.xn--4kq62z5rby2qupq9ub.top/index.js.md5 ","name": "🐈猫源┃放牛/唐三备1"},
@@ -79,4 +77,3 @@
 {"url": "https://gh-proxy.com/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js.md5 ","name": "🐈猫源┃路也迢迢"}
 
 ]}
-

@@ -67,12 +67,10 @@
 {"url": "https://maflya.com/MAfly1/mao/tangs/index.js.md5 ","name": "🐈猫源┃Mafly V3"},
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/mhmdxahmd/mafly/refs/heads/main/MAfly1/mao/tangs/index.js.md5 ","name": "🐈猫源┃Mafly V3备"},
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/nitan-tv/nitan/refs/heads/main/js/index.js.md5 ","name": "🐈猫源┃泥潭采集"},
-{"url": "https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/smdl/index.js.md5 ","name": "🐈猫源┃神秘猫源"},
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/Yswag/xptv-extensions/refs/heads/jstv/index.js.md5 ","name": "🐈猫源┃Y佬 JSTV源"},
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/xymn2023/catbox/refs/heads/main/av/index.js.md5 ","name": "🐈猫源┃兔兔佬 JSTV源"},
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/xiaosag/hmtv/main/index.js.md5 ","name": "🐈猫源┃潇洒1"},
 {"url": "https://gh-proxy.org/https://raw.githubusercontent.com/wangdacui003/hmtv/main/index.js.md5 ","name": "🐈猫源┃潇洒2"},
-{"url": "https://gh-proxy.org/https://raw.githubusercontent.com/LeelandoAi/LeeCatPaw/refs/heads/main/index.js.md5 ","name": "🐈猫源┃狸猫视界"},
 {"url": "https://gh-proxy.com/https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js.md5 ","name": "🐈猫源┃彩豆"},
 {"url": "https://gh-proxy.com/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js.md5 ","name": "🐈猫源┃路也迢迢"}
 
